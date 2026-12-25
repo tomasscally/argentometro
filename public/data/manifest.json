@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T16:06:57.316Z",
+  "generatedAt": "2026-12-25T16:14:30.583Z",
   "indicators": [
     {
       "indicatorId": "cedlas_gini",
       "rows": 58,
       "from": "1974-01-01",
       "to": "2024-01-01",
-      "fetchedAt": "2026-12-24T16:06:07.861Z",
+      "fetchedAt": "2026-12-25T16:12:31.132Z",
       "organismos": [
         "CEDLAS — UNLP y Banco Mundial (SEDLAC)"
       ]
@@ -16,7 +16,7 @@
       "rows": 53,
       "from": "1986-01-01",
       "to": "2022-07-01",
-      "fetchedAt": "2026-12-24T16:06:10.533Z",
+      "fetchedAt": "2026-12-25T16:12:34.289Z",
       "organismos": [
         "CEDLAS — UNLP y Banco Mundial (SEDLAC)"
       ]
@@ -26,7 +26,7 @@
       "rows": 277,
       "from": "2003-01-01",
       "to": "2026-10-01",
-      "fetchedAt": "2026-12-24T16:05:58.194Z",
+      "fetchedAt": "2026-12-25T16:12:20.290Z",
       "organismos": [
         "Series de Tiempo AR — Ministerio de Economía"
       ]
@@ -36,7 +36,7 @@
       "rows": 248,
       "from": "2005-11-01",
       "to": "2026-06-01",
-      "fetchedAt": "2026-12-24T16:05:59.070Z",
+      "fetchedAt": "2026-12-25T16:12:21.233Z",
       "organismos": [
         "Series de Tiempo AR — Ministerio de Economía"
       ]
@@ -46,7 +46,7 @@
       "rows": 29,
       "from": "2003-07-01",
       "to": "2026-07-01",
-      "fetchedAt": "2026-12-24T16:05:59.942Z",
+      "fetchedAt": "2026-12-25T16:12:22.163Z",
       "organismos": [
         "Series de Tiempo AR — Ministerio de Economía"
       ]
@@ -56,7 +56,7 @@
       "rows": 8981,
       "from": "2002-03-04",
       "to": "2026-10-04",
-      "fetchedAt": "2026-12-24T16:06:02.625Z",
+      "fetchedAt": "2026-12-25T16:12:25.047Z",
       "organismos": [
         "Series de Tiempo AR — Ministerio de Economía"
       ]
@@ -66,17 +66,17 @@
       "rows": 92,
       "from": "2003-01-01",
       "to": "2026-04-01",
-      "fetchedAt": "2026-12-24T16:06:03.541Z",
+      "fetchedAt": "2026-12-25T16:12:25.995Z",
       "organismos": [
         "Series de Tiempo AR — Ministerio de Economía"
       ]
     },
     {
       "indicatorId": "reserves",
-      "rows": 3077,
+      "rows": 3078,
       "from": "2014-04-25",
-      "to": "2026-12-21",
-      "fetchedAt": "2026-12-24T16:06:04.749Z",
+      "to": "2026-12-22",
+      "fetchedAt": "2026-12-25T16:12:27.791Z",
       "organismos": [
         "Banco Central de la República Argentina"
       ]
@@ -86,7 +86,7 @@
       "rows": 36,
       "from": "1980-01-01",
       "to": "2024-01-01",
-      "fetchedAt": "2026-12-24T16:06:44.840Z",
+      "fetchedAt": "2026-12-25T16:13:57.757Z",
       "organismos": [
         "World Bank Open Data"
       ]
@@ -96,7 +96,7 @@
       "rows": 40,
       "from": "1981-01-01",
       "to": "2024-01-01",
-      "fetchedAt": "2026-12-24T16:06:45.377Z",
+      "fetchedAt": "2026-12-25T16:14:05.098Z",
       "organismos": [
         "World Bank Open Data"
       ]
@@ -106,7 +106,7 @@
       "rows": 17,
       "from": "1987-01-01",
       "to": "2024-01-01",
-      "fetchedAt": "2026-12-24T16:06:45.856Z",
+      "fetchedAt": "2026-12-25T16:14:15.461Z",
       "organismos": [
         "World Bank Open Data"
       ]
@@ -116,7 +116,7 @@
       "rows": 32,
       "from": "1981-01-01",
       "to": "2024-01-01",
-      "fetchedAt": "2026-12-24T16:06:47.696Z",
+      "fetchedAt": "2026-12-25T16:14:19.541Z",
       "organismos": [
         "World Bank Open Data"
       ]
@@ -126,7 +126,7 @@
       "rows": 20,
       "from": "1984-01-01",
       "to": "2024-01-01",
-      "fetchedAt": "2026-12-24T16:06:48.763Z",
+      "fetchedAt": "2026-12-25T16:14:20.692Z",
       "organismos": [
         "World Bank Open Data"
       ]
@@ -136,7 +136,7 @@
       "rows": 10,
       "from": "2016-01-01",
       "to": "2025-01-01",
-      "fetchedAt": "2026-12-24T16:06:49.868Z",
+      "fetchedAt": "2026-12-25T16:14:21.376Z",
       "organismos": [
         "World Bank Open Data"
       ]
@@ -146,7 +146,7 @@
       "rows": 16,
       "from": "1987-01-01",
       "to": "2022-01-01",
-      "fetchedAt": "2026-12-24T16:06:50.596Z",
+      "fetchedAt": "2026-12-25T16:14:22.433Z",
       "organismos": [
         "World Bank Open Data"
       ]
@@ -156,7 +156,7 @@
       "rows": 3,
       "from": "2022-01-01",
       "to": "2024-01-01",
-      "fetchedAt": "2026-12-24T16:06:51.061Z",
+      "fetchedAt": "2026-12-25T16:14:23.395Z",
       "organismos": [
         "World Bank Open Data"
       ]
@@ -166,7 +166,7 @@
       "rows": 5,
       "from": "2016-01-01",
       "to": "2024-01-01",
-      "fetchedAt": "2026-12-24T16:06:51.575Z",
+      "fetchedAt": "2026-12-25T16:14:24.092Z",
       "organismos": [
         "World Bank Open Data"
       ]
@@ -176,7 +176,7 @@
       "rows": 386,
       "from": "1994-07-01",
       "to": "2026-08-01",
-      "fetchedAt": "2026-12-24T16:06:24.292Z",
+      "fetchedAt": "2026-12-25T16:12:48.506Z",
       "organismos": [
         "Series de Tiempo AR — Ministerio de Economía"
       ]
@@ -186,7 +186,7 @@
       "rows": 275,
       "from": "2003-01-01",
       "to": "2026-08-01",
-      "fetchedAt": "2026-12-24T16:06:57.315Z",
+      "fetchedAt": "2026-12-25T16:14:30.583Z",
       "organismos": [
         "Series de Tiempo AR — Ministerio de Economía"
       ]
@@ -196,7 +196,7 @@
       "rows": 248,
       "from": "2005-11-01",
       "to": "2026-06-01",
-      "fetchedAt": "2026-12-24T16:06:57.316Z",
+      "fetchedAt": "2026-12-25T16:14:30.583Z",
       "organismos": [
         "Series de Tiempo AR — Ministerio de Economía"
       ]
@@ -206,7 +206,7 @@
       "rows": 117,
       "from": "2017-02-01",
       "to": "2026-10-01",
-      "fetchedAt": "2026-12-24T16:06:11.445Z",
+      "fetchedAt": "2026-12-25T16:12:35.254Z",
       "organismos": [
         "Series de Tiempo AR — Ministerio de Economía"
       ]
@@ -216,7 +216,7 @@
       "rows": 117,
       "from": "2017-02-01",
       "to": "2026-10-01",
-      "fetchedAt": "2026-12-24T16:06:12.336Z",
+      "fetchedAt": "2026-12-25T16:12:36.190Z",
       "organismos": [
         "Series de Tiempo AR — Ministerio de Economía"
       ]
@@ -226,67 +226,67 @@
       "rows": 126,
       "from": "2016-04-01",
       "to": "2026-09-01",
-      "fetchedAt": "2026-12-24T16:06:13.221Z",
+      "fetchedAt": "2026-12-25T16:12:37.130Z",
       "organismos": [
         "Series de Tiempo AR — Ministerio de Economía"
       ]
     },
     {
       "indicatorId": "rate_fixed_term",
-      "rows": 2911,
+      "rows": 2912,
       "from": "2015-01-02",
-      "to": "2026-12-22",
-      "fetchedAt": "2026-12-24T16:06:14.475Z",
+      "to": "2026-12-23",
+      "fetchedAt": "2026-12-25T16:12:37.846Z",
       "organismos": [
         "Banco Central de la República Argentina"
       ]
     },
     {
       "indicatorId": "rate_badlar",
-      "rows": 2911,
+      "rows": 2912,
       "from": "2015-01-02",
-      "to": "2026-12-22",
-      "fetchedAt": "2026-12-24T16:06:15.121Z",
+      "to": "2026-12-23",
+      "fetchedAt": "2026-12-25T16:12:38.531Z",
       "organismos": [
         "Banco Central de la República Argentina"
       ]
     },
     {
       "indicatorId": "uva",
-      "rows": 3921,
+      "rows": 3922,
       "from": "2016-03-31",
-      "to": "2026-12-24",
-      "fetchedAt": "2026-12-24T16:06:15.826Z",
+      "to": "2026-12-25",
+      "fetchedAt": "2026-12-25T16:12:39.511Z",
       "organismos": [
         "Banco Central de la República Argentina"
       ]
     },
     {
       "indicatorId": "cer",
-      "rows": 4376,
+      "rows": 4377,
       "from": "2015-01-01",
-      "to": "2026-12-24",
-      "fetchedAt": "2026-12-24T16:06:16.568Z",
+      "to": "2026-12-25",
+      "fetchedAt": "2026-12-25T16:12:40.272Z",
       "organismos": [
         "Banco Central de la República Argentina"
       ]
     },
     {
       "indicatorId": "monetary_base",
-      "rows": 2910,
+      "rows": 2911,
       "from": "2015-01-02",
-      "to": "2026-12-21",
-      "fetchedAt": "2026-12-24T16:06:17.232Z",
+      "to": "2026-12-22",
+      "fetchedAt": "2026-12-25T16:12:40.980Z",
       "organismos": [
         "Banco Central de la República Argentina"
       ]
     },
     {
       "indicatorId": "private_credit",
-      "rows": 2910,
+      "rows": 2911,
       "from": "2015-01-02",
-      "to": "2026-12-21",
-      "fetchedAt": "2026-12-24T16:06:17.894Z",
+      "to": "2026-12-22",
+      "fetchedAt": "2026-12-25T16:12:41.852Z",
       "organismos": [
         "Banco Central de la República Argentina"
       ]
@@ -296,7 +296,7 @@
       "rows": 272,
       "from": "2004-01-01",
       "to": "2026-08-01",
-      "fetchedAt": "2026-12-24T16:06:18.834Z",
+      "fetchedAt": "2026-12-25T16:12:42.822Z",
       "organismos": [
         "Series de Tiempo AR — Ministerio de Economía"
       ]
@@ -306,7 +306,7 @@
       "rows": 260,
       "from": "2005-01-01",
       "to": "2026-08-01",
-      "fetchedAt": "2026-12-24T16:06:19.725Z",
+      "fetchedAt": "2026-12-25T16:12:43.791Z",
       "organismos": [
         "Series de Tiempo AR — Ministerio de Economía"
       ]
@@ -316,7 +316,7 @@
       "rows": 177,
       "from": "2012-01-01",
       "to": "2026-09-01",
-      "fetchedAt": "2026-12-24T16:06:20.644Z",
+      "fetchedAt": "2026-12-25T16:12:44.730Z",
       "organismos": [
         "Series de Tiempo AR — Ministerio de Economía"
       ]
@@ -326,7 +326,7 @@
       "rows": 417,
       "from": "1992-01-01",
       "to": "2026-09-01",
-      "fetchedAt": "2026-12-24T16:06:21.536Z",
+      "fetchedAt": "2026-12-25T16:12:45.676Z",
       "organismos": [
         "Series de Tiempo AR — Ministerio de Economía"
       ]
@@ -336,7 +336,7 @@
       "rows": 417,
       "from": "1992-01-01",
       "to": "2026-09-01",
-      "fetchedAt": "2026-12-24T16:06:22.478Z",
+      "fetchedAt": "2026-12-25T16:12:46.612Z",
       "organismos": [
         "Series de Tiempo AR — Ministerio de Economía"
       ]
@@ -346,7 +346,7 @@
       "rows": 358,
       "from": "1997-01-01",
       "to": "2026-10-01",
-      "fetchedAt": "2026-12-24T16:06:23.356Z",
+      "fetchedAt": "2026-12-25T16:12:47.571Z",
       "organismos": [
         "Series de Tiempo AR — Ministerio de Economía"
       ]
@@ -356,7 +356,7 @@
       "rows": 131,
       "from": "2015-10-01",
       "to": "2026-08-01",
-      "fetchedAt": "2026-12-24T16:06:25.167Z",
+      "fetchedAt": "2026-12-25T16:12:49.437Z",
       "organismos": [
         "Series de Tiempo AR — Ministerio de Economía"
       ]
@@ -366,7 +366,7 @@
       "rows": 121,
       "from": "1996-01-01",
       "to": "2026-01-01",
-      "fetchedAt": "2026-12-24T16:06:26.052Z",
+      "fetchedAt": "2026-12-25T16:12:50.362Z",
       "organismos": [
         "Series de Tiempo AR — Ministerio de Economía"
       ]
@@ -376,7 +376,7 @@
       "rows": 88,
       "from": "2003-07-01",
       "to": "2026-04-01",
-      "fetchedAt": "2026-12-24T16:06:26.912Z",
+      "fetchedAt": "2026-12-25T16:12:51.294Z",
       "organismos": [
         "Series de Tiempo AR — Ministerio de Economía"
       ]
@@ -386,7 +386,7 @@
       "rows": 53,
       "from": "1988-01-01",
       "to": "2024-01-01",
-      "fetchedAt": "2026-12-24T16:06:29.685Z",
+      "fetchedAt": "2026-12-25T16:12:54.108Z",
       "organismos": [
         "CEDLAS — UNLP y Banco Mundial (SEDLAC)"
       ]
@@ -396,7 +396,7 @@
       "rows": 56,
       "from": "1986-01-01",
       "to": "2024-01-01",
-      "fetchedAt": "2026-12-24T16:06:32.400Z",
+      "fetchedAt": "2026-12-25T16:12:57.102Z",
       "organismos": [
         "CEDLAS — UNLP y Banco Mundial (SEDLAC)"
       ]
@@ -406,7 +406,7 @@
       "rows": 56,
       "from": "1986-01-01",
       "to": "2024-01-01",
-      "fetchedAt": "2026-12-24T16:06:34.214Z",
+      "fetchedAt": "2026-12-25T16:12:59.186Z",
       "organismos": [
         "CEDLAS — UNLP y Banco Mundial (SEDLAC)"
       ]
@@ -416,7 +416,7 @@
       "rows": 56,
       "from": "1986-01-01",
       "to": "2024-01-01",
-      "fetchedAt": "2026-12-24T16:06:35.848Z",
+      "fetchedAt": "2026-12-25T16:13:01.272Z",
       "organismos": [
         "CEDLAS — UNLP y Banco Mundial (SEDLAC)"
       ]
@@ -426,7 +426,7 @@
       "rows": 56,
       "from": "1986-01-01",
       "to": "2024-01-01",
-      "fetchedAt": "2026-12-24T16:06:37.291Z",
+      "fetchedAt": "2026-12-25T16:13:03.334Z",
       "organismos": [
         "CEDLAS — UNLP y Banco Mundial (SEDLAC)"
       ]
@@ -436,7 +436,7 @@
       "rows": 55,
       "from": "1986-01-01",
       "to": "2024-01-01",
-      "fetchedAt": "2026-12-24T16:06:38.087Z",
+      "fetchedAt": "2026-12-25T16:13:04.351Z",
       "organismos": [
         "CEDLAS — UNLP y Banco Mundial (SEDLAC)"
       ]
@@ -446,7 +446,7 @@
       "rows": 55,
       "from": "1986-01-01",
       "to": "2024-01-01",
-      "fetchedAt": "2026-12-24T16:06:38.529Z",
+      "fetchedAt": "2026-12-25T16:13:05.139Z",
       "organismos": [
         "CEDLAS — UNLP y Banco Mundial (SEDLAC)"
       ]
@@ -456,7 +456,7 @@
       "rows": 58,
       "from": "1974-01-01",
       "to": "2024-01-01",
-      "fetchedAt": "2026-12-24T16:06:39.042Z",
+      "fetchedAt": "2026-12-25T16:13:06.014Z",
       "organismos": [
         "CEDLAS — UNLP y Banco Mundial (SEDLAC)"
       ]
@@ -466,7 +466,7 @@
       "rows": 57,
       "from": "1980-01-01",
       "to": "2024-01-01",
-      "fetchedAt": "2026-12-24T16:06:39.720Z",
+      "fetchedAt": "2026-12-25T16:13:06.885Z",
       "organismos": [
         "CEDLAS — UNLP y Banco Mundial (SEDLAC)"
       ]
@@ -476,7 +476,7 @@
       "rows": 56,
       "from": "1980-01-01",
       "to": "2024-01-01",
-      "fetchedAt": "2026-12-24T16:06:40.522Z",
+      "fetchedAt": "2026-12-25T16:13:08.119Z",
       "organismos": [
         "CEDLAS — UNLP y Banco Mundial (SEDLAC)"
       ]
@@ -486,7 +486,7 @@
       "rows": 56,
       "from": "1980-01-01",
       "to": "2024-01-01",
-      "fetchedAt": "2026-12-24T16:06:41.494Z",
+      "fetchedAt": "2026-12-25T16:13:09.358Z",
       "organismos": [
         "CEDLAS — UNLP y Banco Mundial (SEDLAC)"
       ]
@@ -496,7 +496,7 @@
       "rows": 57,
       "from": "1980-01-01",
       "to": "2024-01-01",
-      "fetchedAt": "2026-12-24T16:06:41.938Z",
+      "fetchedAt": "2026-12-25T16:13:10.142Z",
       "organismos": [
         "CEDLAS — UNLP y Banco Mundial (SEDLAC)"
       ]
@@ -506,7 +506,7 @@
       "rows": 57,
       "from": "1980-01-01",
       "to": "2024-01-01",
-      "fetchedAt": "2026-12-24T16:06:42.692Z",
+      "fetchedAt": "2026-12-25T16:13:11.101Z",
       "organismos": [
         "CEDLAS — UNLP y Banco Mundial (SEDLAC)"
       ]
@@ -516,7 +516,7 @@
       "rows": 57,
       "from": "1980-01-01",
       "to": "2024-01-01",
-      "fetchedAt": "2026-12-24T16:06:43.370Z",
+      "fetchedAt": "2026-12-25T16:13:12.182Z",
       "organismos": [
         "CEDLAS — UNLP y Banco Mundial (SEDLAC)"
       ]
@@ -526,7 +526,7 @@
       "rows": 56,
       "from": "1980-01-01",
       "to": "2024-01-01",
-      "fetchedAt": "2026-12-24T16:06:43.571Z",
+      "fetchedAt": "2026-12-25T16:13:12.438Z",
       "organismos": [
         "CEDLAS — UNLP y Banco Mundial (SEDLAC)"
       ]
@@ -536,7 +536,7 @@
       "rows": 51,
       "from": "1993-01-01",
       "to": "2024-01-01",
-      "fetchedAt": "2026-12-24T16:06:43.870Z",
+      "fetchedAt": "2026-12-25T16:13:12.758Z",
       "organismos": [
         "CEDLAS — UNLP y Banco Mundial (SEDLAC)"
       ]
@@ -546,7 +546,7 @@
       "rows": 46,
       "from": "1980-01-01",
       "to": "2025-01-01",
-      "fetchedAt": "2026-12-24T16:06:51.599Z",
+      "fetchedAt": "2026-12-25T16:14:24.615Z",
       "organismos": [
         "World Bank Open Data"
       ]
@@ -556,7 +556,7 @@
       "rows": 46,
       "from": "1980-01-01",
       "to": "2025-01-01",
-      "fetchedAt": "2026-12-24T16:06:51.626Z",
+      "fetchedAt": "2026-12-25T16:14:24.674Z",
       "organismos": [
         "World Bank Open Data"
       ]
@@ -566,7 +566,7 @@
       "rows": 46,
       "from": "1980-01-01",
       "to": "2025-01-01",
-      "fetchedAt": "2026-12-24T16:06:52.033Z",
+      "fetchedAt": "2026-12-25T16:14:25.492Z",
       "organismos": [
         "World Bank Open Data"
       ]
@@ -576,7 +576,7 @@
       "rows": 46,
       "from": "1980-01-01",
       "to": "2025-01-01",
-      "fetchedAt": "2026-12-24T16:06:52.454Z",
+      "fetchedAt": "2026-12-25T16:14:26.717Z",
       "organismos": [
         "World Bank Open Data"
       ]
@@ -586,7 +586,7 @@
       "rows": 46,
       "from": "1980-01-01",
       "to": "2025-01-01",
-      "fetchedAt": "2026-12-24T16:06:52.482Z",
+      "fetchedAt": "2026-12-25T16:14:26.820Z",
       "organismos": [
         "World Bank Open Data"
       ]
@@ -596,7 +596,7 @@
       "rows": 7,
       "from": "2018-01-01",
       "to": "2024-01-01",
-      "fetchedAt": "2026-12-24T16:06:52.505Z",
+      "fetchedAt": "2026-12-25T16:14:27.487Z",
       "organismos": [
         "World Bank Open Data"
       ]
@@ -606,7 +606,7 @@
       "rows": 45,
       "from": "1981-01-01",
       "to": "2025-01-01",
-      "fetchedAt": "2026-12-24T16:06:52.532Z",
+      "fetchedAt": "2026-12-25T16:14:28.007Z",
       "organismos": [
         "World Bank Open Data"
       ]
@@ -616,7 +616,7 @@
       "rows": 46,
       "from": "1980-01-01",
       "to": "2025-01-01",
-      "fetchedAt": "2026-12-24T16:06:54.642Z",
+      "fetchedAt": "2026-12-25T16:14:28.329Z",
       "organismos": [
         "World Bank Open Data"
       ]
@@ -626,7 +626,7 @@
       "rows": 46,
       "from": "1980-01-01",
       "to": "2025-01-01",
-      "fetchedAt": "2026-12-24T16:06:55.353Z",
+      "fetchedAt": "2026-12-25T16:14:28.823Z",
       "organismos": [
         "World Bank Open Data"
       ]
@@ -636,7 +636,7 @@
       "rows": 46,
       "from": "1980-01-01",
       "to": "2025-01-01",
-      "fetchedAt": "2026-12-24T16:06:55.385Z",
+      "fetchedAt": "2026-12-25T16:14:28.850Z",
       "organismos": [
         "World Bank Open Data"
       ]
@@ -646,7 +646,7 @@
       "rows": 35,
       "from": "1991-01-01",
       "to": "2025-01-01",
-      "fetchedAt": "2026-12-24T16:06:55.408Z",
+      "fetchedAt": "2026-12-25T16:14:29.207Z",
       "organismos": [
         "World Bank Open Data"
       ]
@@ -656,7 +656,7 @@
       "rows": 35,
       "from": "1991-01-01",
       "to": "2025-01-01",
-      "fetchedAt": "2026-12-24T16:06:55.437Z",
+      "fetchedAt": "2026-12-25T16:14:29.340Z",
       "organismos": [
         "World Bank Open Data"
       ]
@@ -666,7 +666,7 @@
       "rows": 35,
       "from": "1991-01-01",
       "to": "2025-01-01",
-      "fetchedAt": "2026-12-24T16:06:56.509Z",
+      "fetchedAt": "2026-12-25T16:14:29.860Z",
       "organismos": [
         "World Bank Open Data"
       ]
@@ -676,7 +676,7 @@
       "rows": 35,
       "from": "1991-01-01",
       "to": "2025-01-01",
-      "fetchedAt": "2026-12-24T16:06:57.271Z",
+      "fetchedAt": "2026-12-25T16:14:30.550Z",
       "organismos": [
         "World Bank Open Data"
       ]
@@ -686,7 +686,7 @@
       "rows": 35,
       "from": "1991-01-01",
       "to": "2025-01-01",
-      "fetchedAt": "2026-12-24T16:06:57.314Z",
+      "fetchedAt": "2026-12-25T16:14:30.582Z",
       "organismos": [
         "World Bank Open Data"
       ]
